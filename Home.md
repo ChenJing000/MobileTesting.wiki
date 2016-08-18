@@ -13,6 +13,57 @@
 
 ##iOS界面测试
 
-目前我们研究了由Xamarin维护的测试框架中的[calabash](http://calaba.sh)，这个框架能够通过在app中嵌入server，使得测试方通过与server通信来达到测试的目的。进而，与自动化BDD框架[cucumber](https://cucumber.io)结合，可以做到用例的类自然语言描述和执行，底层引擎是ruby。（当然，有人不太乐意使用ruby，相对应的有python框架[Lettuce](http://pythonhosted.org/lettuce/)）
+目前我们研究了由Xamarin维护的测试框架中的[Calabash](http://calaba.sh)，这个框架能够通过在app中嵌入server，使得测试方通过与server通信来达到测试的目的。进而，与自动化BDD框架[Cucumber](https://cucumber.io)结合，可以做到用例的类自然语言描述和执行，底层引擎是ruby。（当然，有人不太乐意使用ruby，相对应的有python框架[Lettuce](http://pythonhosted.org/lettuce/)）
+
+下面，我们先介绍基本的Calabash。
+
+### 安装环境需求
+
+* MacOS 10.10 or 10.11
+* Xcode 6 or 7
+* iOS Devices >= 7.1
+* iOS Simulators >= 8.0
+* ruby >= 2.0 (latest is preferred)
+
+推荐使用rbenv或rvm管理ruby环境。 另外，推荐不要使用sudo来安装gems, 请查阅[为何推荐使用sudo安装gems](https://github.com/calabash/calabash-ios/wiki/Best-Practice:--Never-install-gems-with-sudo).
+
+接下来需要安装Bundler：
+
+```
+$ gem install bundler
+```
+
+### 第一步: 安装calabash.framework
+
+完整的指南在 [Tutorial: How to add Calabash to
+Xcode](https://github.com/calabash/calabash-ios/wiki/Tutorial%3A-How-to-add-Calabash-to-Xcode)
+
+```
+# 安装必要的gems
+$ bundle update
+
+# 确保能编译app
+$ make app
+
+# 下载最新的 calabash.framework
+$ bundle exec calabash-ios download
+```
+
+打开Xcode并更新Linker Flags，注意，为了不影响release版在app store中的发布，这个选项的更改仅限于Debug配置下.
+
+![alt text](https://cloud.githubusercontent.com/assets/466104/10670656/c9c97312-78e6-11e5-8214-750a47a065eb.png "Link calabash.framework")
+
+如下为需加入的linker flags:
+
+```
+-ObjC -force_load "$(SOURCE_ROOT)/calabash.framework/calabash" -framework CFNetwork
+```
+
+接下来，就可以在Xcode中编译和运行iOS模拟器了，运行起来以后，在控制台能看见如下输出：
+
+```
+DEBUG CalabashServer:222 | Creating the server: <LPHTTPServer: 0x7fe97a507ef0>
+DEBUG CalabashServer:223 | Calabash iOS server version: CALABASH VERSION: 0.16.4
+```
 
 
