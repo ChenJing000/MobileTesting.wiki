@@ -199,6 +199,14 @@ tap_point(290,630)
 
 在竖屏情况下点击右下角的一个tabbar。
 
+文本模糊匹配：
+
+```
+touch("* {text CONTAINS '测试产品3'}")
+```
+
+对标记包含“测试产品3”的对象进行点击
+
 更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
 
 使用cucumber自动化测试calabash: [creating-calabash-tests](https://developer.xamarin.com/guides/testcloud/calabash/creating-calabash-tests/)
