@@ -15,7 +15,7 @@
 
 目前我们研究了由Xamarin维护的测试框架中的[Calabash](http://calaba.sh)，这个框架能够通过在app中嵌入server，使得测试方通过与server通信来达到测试的目的。进而，与自动化BDD框架[Cucumber](https://cucumber.io)结合，可以做到用例的类自然语言描述和执行，底层引擎是ruby。（当然，有人不太乐意使用ruby，相对应的有python框架[Lettuce](http://pythonhosted.org/lettuce/)）
 
-下面，我们先介绍基本的Calabash。
+下面，我们先介绍基本的Calabash。（参考文献：[calabash-ios-example](https://github.com/calabash/calabash-ios-example)）
 
 ### 安装环境需求
 
