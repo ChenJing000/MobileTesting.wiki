@@ -201,6 +201,8 @@ tap_point(290,630)
 
 更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
 
+使用cucumber自动化测试calabash: [creating-calabash-tests](https://developer.xamarin.com/guides/testcloud/calabash/creating-calabash-tests/)
+
 其他例子可查阅：[例子](http://www.rubydoc.info/gems/calabash-cucumber/0.9.15#)
 
 ### 对DOM/WebView的支持
