@@ -167,6 +167,12 @@ touch("UITextField marked:'请输入购买金额'")
 
 keyboard_enter_text("123456")
 
+在给定坐标位置点击：
+
+tap_point(290,630)
+
+在竖屏情况下点击右下角的一个tabbar
+
 更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
 
 其他例子可查阅：[例子](http://www.rubydoc.info/gems/calabash-cucumber/0.9.15#)
