@@ -167,6 +167,7 @@ touch("UITextField marked:'请输入购买金额'")
 
 keyboard_enter_text("123456")
 
+更多接口可查阅：[calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.9.15#)
 
 ### 对DOM/WebView的支持
 
