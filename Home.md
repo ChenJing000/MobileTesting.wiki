@@ -167,3 +167,9 @@ touch("UITextField marked:'请输入购买金额'")
 
 keyboard_enter_text("123456")
 
+
+### 对DOM/WebView的支持
+
+Calabash还提供了对webview中元素的深入查询，细节这里不展开，有兴趣可参阅:
+
+[WebView支持](https://github.com/calabash/calabash-android/wiki/06-WebView-Support)
