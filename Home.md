@@ -105,4 +105,40 @@ $ bundle exec calabash-ios console
 
 通常，查询表达式可以为一系列子表达式组成的序列，由空格分隔，例如： `"e0 e1 e2 ... en"`。这些子表达式的类型可以为： `ClassName`, `Filter`, `DOM`。并且计算匹配过程是自左至右。这也意味着，如果给定的是一组view，则匹配的方向是逐渐下降和深入。
 
+### 过滤条件（Filter）
 
+Filter用于根据一定条件筛选出符合条件的视图。一般形式如下:
+
+    prop:val
+
+其中`prop`是一个属性（property）的名字，而`val`则可以是一个字符串、整数或者布尔值。字符串由单引号进行定界，例如`'Cell 2'`表示字符串"Cell 2"。布尔值则通过`true`和`false`表示。
+
+The property names map to "getter"-methods of the view objects. In general `prop:val` will try to call:
+
+- `prop()`
+- `getProp()`
+- `isProp()`
+
+in that order. If no method is found, the view object is not included. If one of the methods is found, it is called, and the result is compared to `val`. If they are equals values, the view is included.
+
+Some names have special meaning. These are `marked`, `index` and `id`, and their meaning is explained below. 
+ 
+`marked`: The simplest and most common filter is `marked`.
+
+    "button marked:'Login'"
+
+This filters by `id`, `contentDescription` or `text`. In the example, first all button views are found. Then only those which have `id`, `contentDescription` or `text` equal to 'Login' are selected (i.e., "filtered" out).
+
+`index`: Filters by index:
+
+    "button index:0"
+
+returns the first button found. We recommend only using `index` in rare cases. The reason is that using `index` leads to fragile tests that often break if the UI changes slightly. 
+
+`id`: A special construct that supports views by string id.
+
+    "button id:'login_button'"
+
+In general, you can filter on any method which returns a simple result like a integer, string or boolean.
+
+    "button isEnabled:true"
