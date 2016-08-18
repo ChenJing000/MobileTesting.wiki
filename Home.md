@@ -179,6 +179,12 @@ query("* marked:'请输入购买金额'")
 touch("UITextField marked:'请输入购买金额'")
 ```
 
+等待键盘被调起：
+
+```
+wait_for_keyboard
+```
+
 输入：
 
 ```
