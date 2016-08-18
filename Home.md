@@ -109,7 +109,9 @@ $ bundle exec calabash-ios console
 
 Filter用于根据一定条件筛选出符合条件的视图。一般形式如下:
 
+```
     prop:val
+```
 
 其中`prop`是一个属性（property）的名字，而`val`则可以是一个字符串、整数或者布尔值。字符串由单引号进行定界，例如`'Cell 2'`表示字符串"Cell 2"。布尔值则通过`true`和`false`表示。
 
@@ -127,51 +129,69 @@ Filter用于根据一定条件筛选出符合条件的视图。一般形式如�
  
 `marked`: 最简单和最通用的过滤器。例如
 
+```
     "button marked:'Login'"
+```
 
 这个将对所有button对象进行过滤，只要在对象的`id`, `contentDescription` 或者 `text`三者之一包含“Login”字符串，则将该对象放入返回结果集。
 
 `index`: 这是返回结果集里对象的位置下标（从0开始），例如:
 
+```
     "button index:0"
+```
 
 返回所有button对象里的第一个。我们建议尽量少用`index`，因为这个会随着UI的变化造成对象的错位而得到错误的测试结果。
 
 `id`: 通过对象的id值进行精确匹配。
 
+```
     "button id:'login_button'"
+```
 
 会返回id值为“login_button”的按钮。
 
 另外，前面提到，还可以根据布尔值进行过滤，例如：
 
+```
     "button isEnabled:true"
+```
 
 #### 交互命令
 
 基本交互命令可以分为查询、触摸、等待等等，例如
 
+```
 query("UITextField marked:'请输入购买金额'")
+```
 
 用于查询所有标有“请输入购买金额”的文本框
 
 另外，可以使用万能通配符来进行匹配，适用于一般测试人员不了解对象类型的情况：
 
+```
 query("* marked:'请输入购买金额'")
+```
 
 然后就是在符合条件的对象上进行点击：
 
+```
 touch("UITextField marked:'请输入购买金额'")
+```
 
 输入：
 
+```
 keyboard_enter_text("123456")
+```
 
 在给定坐标位置点击：
 
+```
 tap_point(290,630)
+```
 
-在竖屏情况下点击右下角的一个tabbar
+在竖屏情况下点击右下角的一个tabbar。
 
 更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
 
