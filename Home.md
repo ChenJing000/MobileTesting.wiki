@@ -13,6 +13,6 @@
 
 ##iOS界面测试
 
-目前我们研究了由Xamarin维护的测试框架中的[calabash](http://calaba.sh)，这个框架能够通过在app中嵌入server，使得测试方通过与server通信来达到测试的目的。进而，与自动化BDD框架[cucumber](https://cucumber.io)结合，可以做到用例的类自然语言描述和执行，底层引擎室ruby。
+目前我们研究了由Xamarin维护的测试框架中的[calabash](http://calaba.sh)，这个框架能够通过在app中嵌入server，使得测试方通过与server通信来达到测试的目的。进而，与自动化BDD框架[cucumber](https://cucumber.io)结合，可以做到用例的类自然语言描述和执行，底层引擎是ruby。（当然，有人不太乐意使用ruby，相对应的有python框架[Lettuce](http://pythonhosted.org/lettuce/)）
 
 
