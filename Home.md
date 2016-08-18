@@ -207,14 +207,17 @@ touch("* {text CONTAINS '测试产品3'}")
 
 对标记包含“测试产品3”的对象进行点击
 
-更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
-
-使用cucumber自动化测试calabash: [creating-calabash-tests](https://developer.xamarin.com/guides/testcloud/calabash/creating-calabash-tests/)
-
-其他例子可查阅：[例子](http://www.rubydoc.info/gems/calabash-cucumber/0.9.15#)
 
 ### 对DOM/WebView的支持
 
 Calabash还提供了对webview中元素的深入查询，细节这里不展开，有兴趣可参阅:
 
 [WebView支持](https://github.com/calabash/calabash-android/wiki/06-WebView-Support)
+
+### 其他参考文献
+
+更多接口可查阅：[Calabash接口](http://www.rubydoc.info/gems/calabash-cucumber/0.12.2/Calabash/Cucumber/Core)
+
+使用cucumber自动化测试calabash: [creating-calabash-tests](https://developer.xamarin.com/guides/testcloud/calabash/creating-calabash-tests/)
+
+其他例子可查阅：[例子](http://www.rubydoc.info/gems/calabash-cucumber/0.9.15#)
