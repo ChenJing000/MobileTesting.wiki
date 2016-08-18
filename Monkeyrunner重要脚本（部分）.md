@@ -1,3 +1,6 @@
+（注：全部代码请克隆本项目即可：[代码库](https://github.com/ChenJing000/MobileTesting)）
+
+以下为部分脚本：
 ## 录屏脚本 monkey_recorder.py
 
 ```
