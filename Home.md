@@ -97,3 +97,12 @@ $ bundle exec calabash-ios console
 # 输入文字 "Hello!"
 > keyboard_enter_text("Hello!")
 ```
+
+### Calabash交互语法简介
+
+#### 基本概念
+查询（Query）表达式即字符串，例如`"button"`匹配当前界面下的所有按钮对象（Class名为button）
+
+通常，查询表达式可以为一系列子表达式组成的序列，由空格分隔，例如： `"e0 e1 e2 ... en"`。这些子表达式的类型可以为： `ClassName`, `Filter`, `DOM`。并且计算匹配过程是自左至右。这也意味着，如果给定的是一组view，则匹配的方向是逐渐下降和深入。
+
+
