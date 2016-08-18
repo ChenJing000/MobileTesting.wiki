@@ -2,4 +2,4 @@
 
 ###[移动测试实践](https://github.com/ChenJing000/MobileTesting/wiki/移动测试实践)
 
-###[Monkeyrunner部分重要脚本](全部已提交到本项目中，checkout本项目即可得到所有脚本文件)](https://github.com/ChenJing000/MobileTesting/wiki/Monkeyrunner重要脚本)
+###[Monkeyrunner部分重要脚本](全部已提交到本项目中，checkout本项目即可得到所有脚本文件)(https://github.com/ChenJing000/MobileTesting/wiki/Monkeyrunner重要脚本)
