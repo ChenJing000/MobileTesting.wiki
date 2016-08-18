@@ -113,32 +113,37 @@ Filter用于根据一定条件筛选出符合条件的视图。一般形式如�
 
 其中`prop`是一个属性（property）的名字，而`val`则可以是一个字符串、整数或者布尔值。字符串由单引号进行定界，例如`'Cell 2'`表示字符串"Cell 2"。布尔值则通过`true`和`false`表示。
 
-The property names map to "getter"-methods of the view objects. In general `prop:val` will try to call:
+上述表达式被用来调用getter方法，通常 `prop:val` 将按照以下顺序进行尝试调用:
 
 - `prop()`
 - `getProp()`
 - `isProp()`
 
-in that order. If no method is found, the view object is not included. If one of the methods is found, it is called, and the result is compared to `val`. If they are equals values, the view is included.
+如果没有符合条件的则返回为空。对`val`的匹配为严格相等。
 
-Some names have special meaning. These are `marked`, `index` and `id`, and their meaning is explained below. 
+#### 几个关键词
+
+有几个名字具有特殊含义，他们是`marked`, `index` 以及 `id`，下面解释含义。 
  
-`marked`: The simplest and most common filter is `marked`.
+`marked`: 最简单和最通用的过滤器。例如
 
     "button marked:'Login'"
 
-This filters by `id`, `contentDescription` or `text`. In the example, first all button views are found. Then only those which have `id`, `contentDescription` or `text` equal to 'Login' are selected (i.e., "filtered" out).
+这个将对所有button对象进行过滤，只要在对象的`id`, `contentDescription` 或者 `text`三者之一包含“Login”字符串，则将该对象放入返回结果集。
 
-`index`: Filters by index:
+`index`: 这是返回结果集里对象的位置下标（从0开始），例如:
 
     "button index:0"
 
-returns the first button found. We recommend only using `index` in rare cases. The reason is that using `index` leads to fragile tests that often break if the UI changes slightly. 
+返回所有button对象里的第一个。我们建议尽量少用`index`，因为这个会随着UI的变化造成对象的错位而得到错误的测试结果。
 
-`id`: A special construct that supports views by string id.
+`id`: 通过对象的id值进行精确匹配。
 
     "button id:'login_button'"
 
-In general, you can filter on any method which returns a simple result like a integer, string or boolean.
+会返回id值为“login_button”的按钮。
+
+另外，前面提到，还可以根据布尔值进行过滤，例如：
 
     "button isEnabled:true"
+
