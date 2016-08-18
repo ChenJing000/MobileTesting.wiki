@@ -25,7 +25,7 @@
 * iOS Simulators >= 8.0
 * ruby >= 2.0 (latest is preferred)
 
-推荐使用rbenv或rvm管理ruby环境。 另外，推荐不要使用sudo来安装gems, 请查阅[为何推荐使用sudo安装gems](https://github.com/calabash/calabash-ios/wiki/Best-Practice:--Never-install-gems-with-sudo).
+推荐使用rbenv或rvm管理ruby环境。 另外，推荐不要使用sudo来安装gems, 请查阅[为何不使用sudo安装gems](https://github.com/calabash/calabash-ios/wiki/Best-Practice:--Never-install-gems-with-sudo).
 
 接下来需要安装Bundler：
 
@@ -66,4 +66,34 @@ DEBUG CalabashServer:222 | Creating the server: <LPHTTPServer: 0x7fe97a507ef0>
 DEBUG CalabashServer:223 | Calabash iOS server version: CALABASH VERSION: 0.16.4
 ```
 
+### 第二步: 启动cucumber(暂时不使用的时候可以跳过)
 
+```
+# Generate a features dir
+$ bundle exec calabash-ios gen
+
+# 告诉Calabash你的app所在路径(see Where is are the .app and ipa? below)
+$ export APP=Products/app/<YourApp>.app
+
+# 尝试运行cucumber
+$ bundle exec cucumber
+```
+
+### 第三步：打开控制台
+
+```
+# The console is a ruby irb
+$ bundle exec calabash-ios console
+# 也可以直接运行 calabash-ios console
+
+# Launch the app with Calabash.
+> start_test_server_in_background
+
+# 可以逐行输入交互命令
+# 查询标记有"Name"的界面对象，如视图、按钮等等，该命令返回所有符合条件的对象
+> query("* marked:'Name'")
+# 对符合括号中条件的对象进行点击，如果符合的对象有多个，则点击第一个（后面会解释，其实就是index为0的对象）
+> touch("* marked:'Name'")
+# 输入文字 "Hello!"
+> keyboard_enter_text("Hello!")
+```
