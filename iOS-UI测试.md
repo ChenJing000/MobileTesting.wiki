@@ -59,6 +59,39 @@
 
 ##测试元素涉及的语法
 
+XCUIApplication： 
+继承XCUIElement，这个类掌管应用程序的生命周期，里面包含两个主要方法 
+launch(): 
+启动程序 
+terminate(): 
+终止程序
+
+XCUIElement: 
+继承NSObject，实现协议XCUIElementAttributes, XCUIElementTypeQueryProvider 
+可以表示系统的各种UI元素 
+exist: 
+可以让你判断当前的UI元素是否存在，如果对一个不存在的元素进行操作，会导致测试组件抛出异常并中断测试 
+descendantsMatchingType(type:XCUIElementType)->XCUIElementQuery: 
+取某种类型的元素以及它的子类集合 
+childrenMatchingType(type:XCUIElementType)->XCUIElementQuery: 
+取某种类型的元素集合，不包含它的子类
+
+这两个方法的区别在于，你仅使用系统的UIButton时，用childrenMatchingType就可以了，如果你还希望查询自己定义的子Button，就要用descendantsMatchingType
+
+###UI元素的基本交互方法
+`` 
+**tap**(): 点击 
+**doubleTap**(): 双击 
+**pressForDuration**(duration: NSTimeInterval): 长按一段时间，在你需要进行延时操作时，这个就派上用场了 
+**swipeUp**(): 向上滑
+**swipeLeft**(): 向左滑
+**swipeRight**(): 向右滑
+**typeText**(text: String): 用于textField和textView输入文本时使用，使用前要确保文本框获得输入焦点，可以使用tap()函数使其获得焦点
+``
+
+XCUIElementAttributes协议 
+里面包含了UIAccessibility中的部分属性 
+如下图 
 
 
  
