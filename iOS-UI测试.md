@@ -80,13 +80,13 @@ childrenMatchingType(type:XCUIElementType)->XCUIElementQuery:
 
 ###UI元素的基本交互方法
 ```
-**tap**(): 点击 
-**doubleTap**(): 双击 
-**pressForDuration**(duration: NSTimeInterval): 长按一段时间，在你需要进行延时操作时，这个就派上用场了 
-**swipeUp**(): 向上滑
-**swipeLeft**(): 向左滑
-**swipeRight**(): 向右滑
-**typeText**(text: String): 用于textField和textView输入文本时使用，使用前要确保文本框获得输入焦点，可以使用tap()函数使其获得焦点
+tap(): 点击 
+doubleTap(): 双击 
+pressForDuration(duration: NSTimeInterval): 长按一段时间，在你需要进行延时操作时，这个就派上用场了 
+swipeUp(): 向上滑
+swipeLeft(): 向左滑
+swipeRight(): 向右滑
+typeText(text: String): 用于textField和textView输入文本时使用，使用前要确保文本框获得输入焦点，可以使用tap()函数使其获得焦点
 ```
 
 XCUIElementAttributes协议 
