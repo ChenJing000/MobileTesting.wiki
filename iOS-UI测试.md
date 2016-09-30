@@ -79,7 +79,7 @@ childrenMatchingType(type:XCUIElementType)->XCUIElementQuery:
 这两个方法的区别在于，你仅使用系统的UIButton时，用childrenMatchingType就可以了，如果你还希望查询自己定义的子Button，就要用descendantsMatchingType
 
 ###UI元素的基本交互方法
-```
+```java
 tap(): 点击 
 doubleTap(): 双击 
 pressForDuration(duration: NSTimeInterval): 长按一段时间，在你需要进行延时操作时，这个就派上用场了 
