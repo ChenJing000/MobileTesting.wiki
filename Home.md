@@ -5,3 +5,5 @@
 ###[Monkeyrunner部分重要脚本](https://github.com/ChenJing000/MobileTesting/wiki/Monkeyrunner部分重要脚本)
 
 注：全部已提交到本项目中，克隆本项目即可得到所有脚本文件
+
+###[iOS-UI测试](https://github.com/ChenJing000/MobileTesting/wiki/iOS-UI测试)
