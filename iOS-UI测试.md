@@ -79,7 +79,7 @@ childrenMatchingType(type:XCUIElementType)->XCUIElementQuery:
 这两个方法的区别在于，你仅使用系统的UIButton时，用childrenMatchingType就可以了，如果你还希望查询自己定义的子Button，就要用descendantsMatchingType
 
 ###UI元素的基本交互方法
-`` 
+```
 **tap**(): 点击 
 **doubleTap**(): 双击 
 **pressForDuration**(duration: NSTimeInterval): 长按一段时间，在你需要进行延时操作时，这个就派上用场了 
@@ -87,7 +87,7 @@ childrenMatchingType(type:XCUIElementType)->XCUIElementQuery:
 **swipeLeft**(): 向左滑
 **swipeRight**(): 向右滑
 **typeText**(text: String): 用于textField和textView输入文本时使用，使用前要确保文本框获得输入焦点，可以使用tap()函数使其获得焦点
-``
+```
 
 XCUIElementAttributes协议 
 里面包含了UIAccessibility中的部分属性 
