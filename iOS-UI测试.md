@@ -8,5 +8,18 @@
 
 下面我们来详细介绍一下该框架的使用。
 
-###CCC
-iOS测试
+##创建步骤
+
+###第一步：添加UI Tests
+如果是新项目，则创建工程的时候可以直接勾选选项，如下图 
+
+![创建项目](http://cc.cocimg.com/api/uploads/20150701/1435721007417584.png)
+
+如果是已有的项目，可以通过添加target的方式添加一个UI Tests，点击xcode的菜单，找到target栏
+
+![已有项目添加Target](http://cc.cocimg.com/api/uploads/20150701/1435721039222717.png)
+
+在Test选项中选择Cocoa Touch UI Testing Bundle 
+
+![选择测试类型](http://cc.cocimg.com/api/uploads/20150701/1435721045957787.png)
+
