@@ -7,5 +7,3 @@
 注：全部已提交到本项目中，克隆本项目即可得到所有脚本文件
 
 ###[iOS-UI测试](https://github.com/ChenJing000/MobileTesting/wiki/iOS-UI测试)
-
-###[常见代码问题与编码习惯改进](https://github.com/ChenJing000/MobileTesting/wiki/常见代码问题与编码习惯改进)
